@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f172a" />
+    <meta name="description"
+        content="Editkaro.in – Social media marketing & video editing portfolio showcasing short-form, long-form, gaming, football edits, ecommerce ads, documentary style, color grading, anime & ads." />
+    <title>Editkaro.in · Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header class="nav">
+        <div class="nav-inner">
+            <div class="brand">
+                <div class="brand-logo">Ek</div>
+                <div>
+                    <div style="font-size:18px">Editkaro<span style="color:var(--brand-2)">.in</span></div>
+                    <small style="color:var(--muted)">Social Media Marketing · Video Editing</small>
+                </div>
+            </div>
+            <div class="nav-actions">
+                <button class="btn" id="toggleTheme" title="Toggle background glow">Glow</button>
+                <a class="btn primary" href="#contact">Hire Us</a>
+                <a class="btn primary" href="#contactus">Contact Us</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero reveal">
+            <div>
+                <h1>High‑impact edits that spark <span
+                        style="background:linear-gradient(135deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent">attention</span>
+                    and convert <span style="white-space:nowrap">views → buyers</span>.</h1>
+                <p>From thumb‑stopping Shorts to cinematic long‑form and thumb‑friendly ecommerce ads, Editkaro.in
+                    crafts edits that match platform algorithms and brand goals.</p>
+                <div class="pill-row">
+                    <span class="pill">Short‑form</span>
+                    <span class="pill">Long‑form</span>
+                    <span class="pill">Gaming</span>
+                    <span class="pill">Football</span>
+                    <span class="pill">eCommerce Ads</span>
+                    <span class="pill">Documentary</span>
+                    <span class="pill">Color Grading</span>
+                    <span class="pill">Anime</span>
+                </div>
+            </div>
+            <div class="hero-card">
+                <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap:8px;">
+                    <img src="https://images.unsplash.com/photo-1524253482453-3fed8d2fe12b?q=80&w=1200&auto=format&fit=crop"
+                        alt="Editing desk" style="width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:14px;">
+                    <img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?q=80&w=1200&auto=format&fit=crop"
+                        alt="Timeline" style="width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:14px;">
+                    <img src="https://images.unsplash.com/photo-1516259762381-22954d7d3ad2?q=80&w=1200&auto=format&fit=crop"
+                        alt="Color grading"
+                        style="width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:14px;">
+                </div>
+                <div class="stats">
+                    <div class="stat"><b>500M+</b>
+                        <div style="color:var(--muted); font-size:12px">Views Edited</div>
+                    </div>
+                    <div class="stat"><b>8</b>
+                        <div style="color:var(--muted); font-size:12px">Core Categories</div>
+                    </div>
+                    <div class="stat"><b>24‑48h</b>
+                        <div style="color:var(--muted); font-size:12px">Turnarounds</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FILTERS -->
+        <div class="toolbar reveal">
+            <div class="filters" id="filters"></div>
+            <div class="search-sort">
+                <input class="input" id="search" placeholder="Search videos, tags…" />
+                <select class="input" id="sort">
+                    <option value="new">Newest</option>
+                    <option value="az">A → Z</option>
+                    <option value="len">Shortest Duration</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- GRID -->
+        <section>
+            <h2 class="section-title reveal">Portfolio</h2>
+            <div class="grid" id="grid"></div>
+        </section>
+
+        <!-- CTA -->
+        <section id="contact" class="reveal" style="margin-bottom: 60px;">
+            <h2 class="section-title">Let’s scale your content</h2>
+            <div class="cta">
+                <div>
+                    <div style="font-weight:800; font-size:18px; margin-bottom:6px">Tell us your goal — we’ll edit for it
+                    </div>
+                    <div style="color:var(--muted)">Brand awareness, newsletter signups, app installs, or pure
+                        watch‑time — we tailor pacing, subtitles, SFX, and grade to win your metric.
+                    </div>
+                </div>
+                <a class="btn primary" href="mailto:hello@editkaro.in">Book a Free Brief Call</a>
+            </div>
+        </section>
+    </main>
+
+    <section id="contactus" class="contact-section">
+        <h2>Contact Us</h2>
+        <p>Ready to supercharge your brand? <a href="mailto:hello@editkaro.in">hello@editkaro.in</a></p>
+        <div class="social-links">
+            <a href="https://instagram.com/editkaro.in" target="_blank" aria-label="Instagram"><img
+                    src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/instagram.svg" alt="Instagram"></a>
+            <a href="https://youtube.com/@editkaro" target="_blank" aria-label="YouTube"><img
+                    src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/youtube.svg" alt="YouTube"></a>
+        </div>
+    </section>
+
+    <footer>
+        © <span id="year"></span> Editkaro.in · Built with ♥ for <a href="https://www.vaultofcodes.in/" target="_blank">Vault of Codes</a>
+    </footer>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <div class="lightbox-inner">
+            <div class="lightbox-video" id="lightboxMedia"></div>
+            <div class="lightbox-bar">
+                <div class="lb-title" id="lightboxTitle">&nbsp;</div>
+                <div class="lb-ctrls">
+                    <button class="icon-btn" id="prevBtn" title="Previous (←)">◀</button>
+                    <button class="icon-btn" id="nextBtn" title="Next (→)">▶</button>
+                    <button class="icon-btn" id="closeBtn" title="Close (Esc)">✕</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
